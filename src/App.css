@@ -134,10 +134,10 @@ button {
   margin-top: 10px;
 }
 
-button:hover {
+/* button:hover {
   background: #5a6fd8;
   transform: translateY(-2px);
-}
+} */
 
 .link-button {
   background: none;
